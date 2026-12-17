@@ -1,0 +1,21 @@
+{
+	"appId": "com.venusgroup.venusone",
+	"appName": "Venus One",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"allowNavigation": [
+			"*.supabase.co",
+			"wa.me",
+			"api.whatsapp.com",
+			"www.google.com",
+			"maps.google.com"
+		]
+	},
+	"android": {
+		"backgroundColor": "#FFFFFF",
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}
