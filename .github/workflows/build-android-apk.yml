@@ -27,17 +27,13 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
-        with:
-          packages: |
-            platform-tools
-            platforms;android-35
-            build-tools;35.0.0
 
-      - name: Configure Android local.properties
+      - name: Install Android 35 SDK & configure local.properties
         shell: bash
         run: |
           SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
           echo "Using ANDROID_HOME=$SDK_ROOT"
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
           echo "sdk.dir=$SDK_ROOT" > android/local.properties
 
       - name: Install npm dependencies
